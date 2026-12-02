@@ -10,3 +10,6 @@ Go to tss [here](https://tss.ucsd.edu/fiori)
 
 image here:
 ![ucsd](images.png)
+
+cool thing:
+![cool](cool.gif)
